@@ -1,0 +1,6 @@
+{
+  "name": "SmakeupShop — Samara Moscote Makeup Shop",
+  "description": "Página Link-in-Bio oficial de Samara Moscote Makeup Shop en Riohacha, La Guajira, con catálogo de maquillaje y panel de administración integrado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F4F0"/>
+      <stop offset="100%" stop-color="#ECE4DC"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E7BEA6"/>
+      <stop offset="100%" stop-color="#D7A78B"/>
+    </linearGradient>
+    <linearGradient id="tube" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C89B6E"/>
+      <stop offset="50%" stop-color="#DFB689"/>
+      <stop offset="100%" stop-color="#B88759"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="320" fill="url(#bg1)"/>
+  <!-- Soft studio shadow -->
+  <ellipse cx="148" cy="285" rx="95" ry="18" fill="#D5C6B8" opacity="0.5"/>
+  <!-- Diagonal arm/hand silhouette with concealer shade swatches -->
+  <g transform="rotate(-24 150 185)">
+    <rect x="68" y="88" width="110" height="225" rx="52" fill="url(#skin)"/>
+    <!-- Concealer swatches -->
+    <rect x="86" y="132" width="54" height="17" rx="8.5" fill="#F2D7C0"/>
+    <rect x="88" y="158" width="54" height="17" rx="8.5" fill="#E6C19F"/>
+    <rect x="90" y="184" width="54" height="17" rx="8.5" fill="#D5A67E"/>
+    <rect x="92" y="210" width="54" height="17" rx="8.5" fill="#BE8A62"/>
+    <rect x="94" y="236" width="54" height="17" rx="8.5" fill="#9A6845"/>
+  </g>
+  <!-- Concealer bottle held at top -->
+  <g transform="rotate(14 205 68)">
+    <rect x="184" y="2" width="44" height="58" rx="8" fill="#18181B"/>
+    <rect x="184" y="52" width="44" height="10" fill="#D4AF37"/>
+    <rect x="185" y="62" width="42" height="72" rx="10" fill="url(#tube)"/>
+    <text x="206" y="96" font-family="sans-serif" font-size="8" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.8">MAJIKAL</text>
+    <text x="206" y="107" font-family="sans-serif" font-size="6.5" fill="#FFF7ED" text-anchor="middle">CONCEALER</text>
+  </g>
+</svg>
